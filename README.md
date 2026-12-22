@@ -1,4 +1,7 @@
-# CarolinaDB - for Dra. Ana Carolina de Oliveira Campos — OAB/DF 73.471.
+# CarolinaDB 
+
+A Tribute to My Wife: Dra. Ana Carolina de Oliveira Campos — OAB/DF 73.471.
+
 <p align="center">
   <img src="img/logo.jpg" alt="CarolinaDB — invariant-compiled consistency for distributed stateful systems" width="600" />
 </p>
